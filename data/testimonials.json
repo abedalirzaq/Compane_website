@@ -1,0 +1,70 @@
+{
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Alex Thompson",
+      "role": "CTO",
+      "company": "TechStart Inc.",
+      "image": "/placeholder.svg?height=100&width=100",
+      "content": "CodeForge Solutions transformed our entire digital infrastructure. Their expertise in cloud architecture and AI implementation helped us scale from a startup to serving millions of users. The team's dedication and technical excellence are unmatched.",
+      "rating": 5,
+      "projectType": "Cloud Infrastructure & AI Solutions",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "name": "Maria Garcia",
+      "role": "Product Manager",
+      "company": "HealthTech Solutions",
+      "image": "/placeholder.svg?height=100&width=100",
+      "content": "Working with CodeForge was a game-changer for our healthcare platform. They delivered a HIPAA-compliant mobile app that exceeded our expectations. The attention to detail and user experience design was exceptional.",
+      "rating": 5,
+      "projectType": "Mobile App Development",
+      "featured": true
+    },
+    {
+      "id": "3",
+      "name": "James Wilson",
+      "role": "Founder & CEO",
+      "company": "EcoCommerce",
+      "image": "/placeholder.svg?height=100&width=100",
+      "content": "The e-commerce platform CodeForge built for us increased our conversion rate by 40%. Their full-stack development skills and understanding of modern web technologies made all the difference.",
+      "rating": 5,
+      "projectType": "E-commerce Platform",
+      "featured": false
+    },
+    {
+      "id": "4",
+      "name": "Dr. Sarah Mitchell",
+      "role": "Research Director",
+      "company": "AI Research Lab",
+      "image": "/placeholder.svg?height=100&width=100",
+      "content": "CodeForge helped us implement machine learning models into our research platform. Their AI expertise and ability to translate complex requirements into working solutions was impressive.",
+      "rating": 5,
+      "projectType": "AI & Machine Learning",
+      "featured": true
+    },
+    {
+      "id": "5",
+      "name": "Michael Chen",
+      "role": "Operations Manager",
+      "company": "LogiFlow Systems",
+      "image": "/placeholder.svg?height=100&width=100",
+      "content": "The DevOps automation solution CodeForge implemented reduced our deployment time by 80%. Their cloud expertise and attention to security best practices gave us confidence in our infrastructure.",
+      "rating": 5,
+      "projectType": "DevOps & Cloud Solutions",
+      "featured": false
+    },
+    {
+      "id": "6",
+      "name": "Lisa Rodriguez",
+      "role": "Marketing Director",
+      "company": "Creative Agency Pro",
+      "image": "/placeholder.svg?height=100&width=100",
+      "content": "CodeForge delivered a beautiful, responsive website that perfectly captured our brand. The performance optimization and SEO implementation resulted in a 60% increase in organic traffic.",
+      "rating": 5,
+      "projectType": "Web Development & SEO",
+      "featured": false
+    }
+  ]
+}

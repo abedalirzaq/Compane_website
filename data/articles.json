@@ -1,0 +1,68 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "The Future of AI in Software Development",
+      "slug": "future-ai-software-development",
+      "excerpt": "Exploring how artificial intelligence is revolutionizing the way we build and maintain software applications.",
+      "content": "Artificial Intelligence is transforming every aspect of software development, from code generation to testing and deployment. In this comprehensive guide, we explore the current state of AI tools and their impact on developer productivity...",
+      "author": "Sarah Chen",
+      "authorRole": "CEO & Co-Founder",
+      "authorImage": "/placeholder.svg?height=100&width=100",
+      "publishedAt": 1704153600000,
+      "readTime": "8 min read",
+      "category": "Technology",
+      "tags": ["AI", "Software Development", "Machine Learning", "Automation"],
+      "image": "/placeholder.svg?height=400&width=800&text=AI+in+Software+Development",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "title": "Building Scalable Web Applications with Next.js",
+      "slug": "scalable-web-apps-nextjs",
+      "excerpt": "A deep dive into best practices for creating high-performance, scalable web applications using Next.js and modern React patterns.",
+      "content": "Next.js has become the go-to framework for building production-ready React applications. In this article, we'll explore advanced techniques for optimizing performance, implementing server-side rendering, and scaling your applications...",
+      "author": "Marcus Rodriguez",
+      "authorRole": "CTO & Co-Founder",
+      "authorImage": "/placeholder.svg?height=100&width=100",
+      "publishedAt": 1703980800000,
+      "readTime": "12 min read",
+      "category": "Web Development",
+      "tags": ["Next.js", "React", "Performance", "Scalability"],
+      "image": "/placeholder.svg?height=400&width=800&text=Next.js+Development",
+      "featured": false
+    },
+    {
+      "id": "3",
+      "title": "Cloud Security Best Practices for Modern Applications",
+      "slug": "cloud-security-best-practices",
+      "excerpt": "Essential security measures every development team should implement when building cloud-native applications.",
+      "content": "As more applications move to the cloud, security becomes paramount. This guide covers essential security practices, from identity management to data encryption, that every development team should implement...",
+      "author": "David Kim",
+      "authorRole": "Senior Developer",
+      "authorImage": "/placeholder.svg?height=100&width=100",
+      "publishedAt": 1703808000000,
+      "readTime": "10 min read",
+      "category": "Security",
+      "tags": ["Cloud Security", "DevOps", "Best Practices", "AWS"],
+      "image": "/placeholder.svg?height=400&width=800&text=Cloud+Security",
+      "featured": false
+    },
+    {
+      "id": "4",
+      "title": "The Rise of Low-Code Development Platforms",
+      "slug": "rise-low-code-platforms",
+      "excerpt": "How low-code platforms are democratizing software development and what it means for traditional developers.",
+      "content": "Low-code development platforms are changing the landscape of software development by enabling non-technical users to build applications. We examine the benefits, limitations, and future of this technology...",
+      "author": "Emily Johnson",
+      "authorRole": "Lead Designer",
+      "authorImage": "/placeholder.svg?height=100&width=100",
+      "publishedAt": 1703635200000,
+      "readTime": "6 min read",
+      "category": "Technology",
+      "tags": ["Low-Code", "No-Code", "Development Tools", "Innovation"],
+      "image": "/placeholder.svg?height=400&width=800&text=Low-Code+Platforms",
+      "featured": true
+    }
+  ]
+}
